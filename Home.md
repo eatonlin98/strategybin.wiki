@@ -8,3 +8,6 @@ Here are some basic info you need to know before making a strategy... but in pie
 
 如何将构建因子并回测
 https://github.com/apachecn/quant-learning/blob/master/docs/16.md
+
+其他人的策略
+https://quant.10jqka.com.cn/view/user.html#/user/555052904
