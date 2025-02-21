@@ -11,3 +11,6 @@ https://github.com/apachecn/quant-learning/blob/master/docs/16.md
 
 其他人的策略
 https://quant.10jqka.com.cn/view/user.html#/user/555052904
+
+简单策略基础知识
+https://github.com/datawhalechina/whale-quant/blob/master/notebook/ch03_%E8%82%A1%E7%A5%A8%E6%95%B0%E6%8D%AE%E8%8E%B7%E5%8F%96/ch03_%E8%82%A1%E7%A5%A8%E6%95%B0%E6%8D%AE%E8%8E%B7%E5%8F%96.ipynb
