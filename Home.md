@@ -3,7 +3,7 @@ Here are some basic info you need to know before making a strategy... but in pie
 
 
 ![image](https://github.com/user-attachments/assets/5db3b2c9-ed83-4bf8-b85d-40d4770960ca)
-
+https://bigquant.com/wiki/doc/7hUcXKutKq
 主要策略介绍：https://beefyheisenberg.github.io/52.Financing/F52z.Quant-%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E7%BB%8F%E5%85%B8%E7%AD%96%E7%95%A5zz/
 
 如何将构建因子并回测
